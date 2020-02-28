@@ -3,5 +3,6 @@
 For every pencil we have a 
 * image
 * name
+* description
 * price
 * one to many buyers
