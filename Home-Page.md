@@ -1,5 +1,5 @@
 On the home page display following per product:
-* images
+* image
 * title
 * price
 
